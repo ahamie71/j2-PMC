@@ -75,3 +75,4 @@ print("--- Adversarial : outlier extreme ---")
 print("MedInc normalise pour X_extreme :", round(X_extreme_norm[0, 0], 2))
 print("(valeur tres loin de [-3, 3] : un modele entraine sur des donnees")
 print(" normales n'a jamais vu une valeur pareille, il extrapolera au hasard)")
+
